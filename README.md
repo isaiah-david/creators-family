@@ -1,6 +1,6 @@
 # Creators Family
 
-Creators Family is a professional platform built for [Company Name], powered by **BitPi Connect**.  
+Creators Family is a professional platform built for Kingsbyte Digital Innovation Hub Ltd, powered by **BitPi Connect**.  
 This repository contains the full codebase, documentation, and resources for the platform.
 
 ---
